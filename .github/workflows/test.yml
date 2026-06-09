@@ -333,6 +333,6 @@ jobs:
 
     steps:
     - name: Decide whether the needed jobs succeeded or failed
-      uses: re-actors/alls-green@223e4bb7a751b91f43eda76992bcfbf23b8b0302
+      uses: re-actors/alls-green@a638d6464689bbb24c325bb3fe9404d63a913030
       with:
         jobs: ${{ toJSON(needs) }}
